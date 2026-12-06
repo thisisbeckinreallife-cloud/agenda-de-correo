@@ -1,0 +1,30 @@
+:root{color-scheme:light;--ink:#183b34;--muted:#495f58;--paper:#f8f6ef;--line:#c8d0c3;--accent:#8a491d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.04rem/1.65 system-ui,-apple-system,sans-serif}
+a{color:inherit;text-underline-offset:.19em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-8rem;padding:.5rem 1rem;background:white}
+.skip:focus{top:1rem}
+header,footer{max-width:70rem;margin:auto;padding:1.1rem clamp(1.2rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line)}
+.brand{font-family:Georgia,serif;font-size:1.36rem;text-decoration:none}
+nav{display:flex;gap:.45rem 1.4rem;flex-wrap:wrap}
+nav a{font-size:.92rem;color:var(--muted)}
+nav a[aria-current=page]{font-weight:650;color:var(--ink)}
+main{max-width:51rem;margin:clamp(2.4rem,7vw,5.2rem) auto 4rem;padding:0 clamp(1.2rem,4vw,3rem)}
+h1,h2{font-family:Georgia,serif;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.8vw,4.7rem);line-height:1.08;letter-spacing:-.043em;margin:.18em 0 .45em}
+h2{font-size:clamp(1.45rem,3.8vw,2rem);line-height:1.2;margin:1.8rem 0 .45rem}
+p{margin:.5rem 0 1rem}
+.lead{font-size:clamp(1.15rem,2.1vw,1.44rem);line-height:1.47;color:var(--muted);max-width:47rem}
+ul,ol{padding-left:1.4rem}
+li+li{margin-top:.55rem}
+small{color:var(--muted)}
+code{font: .91em ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.panel{padding:1.1rem 1.4rem;border-left:3px solid var(--ink);background:#eff1e9;margin:1.6rem 0}
+.panel p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);font-size:.89rem;color:var(--muted);margin-bottom:1rem}
+@media (max-width:38rem){header{align-items:flex-start;gap:.6rem}main{margin-bottom:2.5rem}nav{gap:.4rem 1rem}.panel{padding:.8rem 1rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
